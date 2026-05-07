@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+  <section class="dashboard-panel">
+    <h2>Dashboard</h2>
+    <p>Welcome back, <strong>{{ user.name }}</strong>.</p>
+    <dl>
+      <dt>Email</dt>
+      <dd>{{ user.email }}</dd>
+      <dt>Member since</dt>
+      <dd>{{ user.created_at }}</dd>
+    </dl>
+    <p>Use the API endpoint <code>/api/profile</code> to fetch your profile as JSON.</p>
+  </section>
+{% endblock %}

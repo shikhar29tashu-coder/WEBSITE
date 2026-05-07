@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block content %}
+  <section class="hero">
+    <h1>Secure User Authentication Demo</h1>
+    <p>Create an account, sign in, and access a protected dashboard backed by a real database.</p>
+    {% if not user %}
+      <div class="call-to-actions">
+        <a class="button" href="{{ url_for('signup') }}">Sign Up</a>
+        <a class="button secondary" href="{{ url_for('login') }}">Login</a>
+      </div>
+    {% else %}
+      <div class="call-to-actions">
+        <a class="button" href="{{ url_for('dashboard') }}">Open Dashboard</a>
+      </div>
+    {% endif %}
+  </section>
+{% endblock %}
